@@ -354,8 +354,8 @@ function addWebDomain($config) {
             'php'                     => 'php-fpm',
             'php_fpm_use_socket'      => 'y',
             'suexec'                  => 'y',
-            'backup_interval'         => 'daily',
-            'backup_copies'           => 2,
+            'backup_interval'         => 'none',
+            'backup_copies'           => 1,
             'backup_format_web'       => 'default',
             'backup_format_db'        => 'gzip',
             'backup_excludes'         => 'private,tmp,web,log',
@@ -764,8 +764,8 @@ function addDatabase($config) {
             'database_quota'       => '-1',
             'remote_access'        => 'n',
             'remote_ips'           => '',
-            'backup_interval'      => 'daily',
-            'backup_copies'        => 2,
+            'backup_interval'      => 'none',
+            'backup_copies'        => 1,
             'active'               => 'y'
         );
 
